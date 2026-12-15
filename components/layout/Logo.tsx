@@ -11,8 +11,10 @@ export function Logo() {
       <Image
         src="/logos/impact_axis_black_transparent.png"
         alt="Impact Axis"
-        width={1363}
-        height={1313}
+        // The file's shape at about the size it is shown (40px tall), so the
+        // browser downloads a small copy rather than the 1363px original.
+        width={84}
+        height={81}
         className="h-9 w-auto md:h-8 xl:h-10"
         priority
       />

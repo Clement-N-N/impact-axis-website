@@ -47,3 +47,6 @@ yarn-error.log*
 next-env.d.ts
 gsap_animation_issues.md
 newsletter_integration_plan.md
+
+# resized images built by scripts/optimize-images.mjs
+/public/_img/
